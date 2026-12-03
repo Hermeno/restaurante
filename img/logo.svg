@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 192 192" width="192" height="192" role="img" aria-labelledby="ca-title">
+  <title id="ca-title">Restaurante Calçada Alta · Manaus</title>
+  <defs>
+    <!-- letters drawn as paths (no font needed); baseline y=0, cap height 13 -->
+    <g id="ca-C"><path d="M3 -8.25V-8.6A3 3 0 0 0 -3 -8.6V-4.4A3 3 0 0 0 3 -4.4V-4.75" fill="none" stroke="currentColor" stroke-width="2.8"/></g>
+    <g id="ca-Cc"><path d="M3 -8.25V-8.6A3 3 0 0 0 -3 -8.6V-4.4A3 3 0 0 0 3 -4.4V-4.75" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M0.35 -0.8V0.9C2.4 0.85 2.5 2.7 -1 2.55" fill="none" stroke="currentColor" stroke-width="1.7"/></g>
+    <g id="ca-A"><path d="M-5.5 0L-1.15 -13L1.15 -13L5.5 0L2.37 0L1.47 -2.7L-1.47 -2.7L-2.37 0ZM-0.76 -4.8L0 -7.08L0.76 -4.8Z" fill-rule="evenodd"/></g>
+    <g id="ca-L"><path d="M-2.25 -13V-1.4H3.65" fill="none" stroke="currentColor" stroke-width="2.8"/></g>
+    <g id="ca-D"><path d="M-3.15 -11.6H-0.76A3.91 3.91 0 0 1 3.15 -7.69V-5.31A3.91 3.91 0 0 1 -0.76 -1.4H-3.15Z" fill="none" stroke="currentColor" stroke-width="2.8"/></g>
+    <g id="ca-T"><path d="M-4.35 -11.6H4.35M0 -11.6V0" fill="none" stroke="currentColor" stroke-width="2.8"/></g>
+    <g id="ca-M"><path d="M-5.95 0L-5.95 -13L-2.88 -13L0 -7.29L2.88 -13L5.95 -13L5.95 0L3.15 0L3.15 -7.45L0 -1.2L-3.15 -7.45L-3.15 0Z"/></g>
+    <g id="ca-N"><path d="M-4.9 0L-4.9 -13L-1.61 -13L2.1 -5.59L2.1 -13L4.9 -13L4.9 0L1.61 0L-2.1 -7.41L-2.1 0Z"/></g>
+    <g id="ca-U"><path d="M-3.1 -13V-4.5A3.1 3.1 0 0 0 3.1 -4.5V-13" fill="none" stroke="currentColor" stroke-width="2.8"/></g>
+    <g id="ca-S"><path d="M2.73 -8.38V-8.93A2.73 2.67 0 0 0 -2.73 -8.93C-2.73 -5.92 2.9 -7.08 2.9 -4.07A2.9 2.67 0 0 1 -2.9 -4.07V-4.52" fill="none" stroke="currentColor" stroke-width="2.8"/></g>
+  </defs>
+  <!-- badge: dark disc, side wings, outer and inner rings -->
+  <circle cx="100" cy="100" r="82" fill="#111"/>
+  <path fill="#CA4E0B" d="M153.2 88.9H188.5V95.1H153.2ZM153.2 96.9H193V103.1H153.2ZM153.2 104.9H188.5V111.1H153.2ZM11.5 88.9H46.8V95.1H11.5ZM7 96.9H46.8V103.1H7ZM11.5 104.9H46.8V111.1H11.5Z"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#F77B39" stroke-width="4"/>
+  <circle cx="100" cy="100" r="53.2" fill="none" stroke="#CA4E0B" stroke-width="3.4"/>
+  <!-- top arc: CALÇADA ALTA -->
+  <g fill="#F77B39" color="#F77B39">
+    <use href="#ca-C" transform="rotate(-60.22 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-A" transform="rotate(-48.15 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-L" transform="rotate(-37 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-Cc" transform="rotate(-27.41 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-A" transform="rotate(-15.33 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-D" transform="rotate(-3.12 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-A" transform="rotate(9.1 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-A" transform="rotate(27.99 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-L" transform="rotate(39.14 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-T" transform="rotate(48 100 100) translate(100 39.8) scale(1.15)"/>
+    <use href="#ca-A" transform="rotate(59.15 100 100) translate(100 39.8) scale(1.15)"/>
+  </g>
+  <!-- centre: four stars, fork (tines up-right), knife (blade up-left) cut free with a dark outline -->
+  <path fill="#F77B39" d="M100 60L101.2 63.34L104.76 63.45L101.95 65.63L102.94 69.05L100 67.05L97.06 69.05L98.05 65.63L95.24 63.45L98.8 63.34ZM65 95L66.2 98.34L69.76 98.45L66.95 100.63L67.94 104.05L65 102.05L62.06 104.05L63.05 100.63L60.24 98.45L63.8 98.34ZM135 95L136.2 98.34L139.76 98.45L136.95 100.63L137.94 104.05L135 102.05L132.06 104.05L133.05 100.63L130.24 98.45L133.8 98.34ZM100 130L101.2 133.34L104.76 133.45L101.95 135.63L102.94 139.05L100 137.05L97.06 139.05L98.05 135.63L95.24 133.45L98.8 133.34Z"/>
+  <path transform="translate(100 100) rotate(45)" fill="#F77B39" d="M-6.5 -34V-46A1.5 1.5 0 0 1 -3.5 -46V-34ZM-1.5 -34V-46A1.5 1.5 0 0 1 1.5 -46V-34ZM3.5 -34V-46A1.5 1.5 0 0 1 6.5 -46V-34ZM-6.5 -34.6H6.5V-32.4C6.5 -25.5 3.2 -23.5 2.6 -20V-13C2.6 -9.5 4.3 -8.5 4.3 -4.5V0H-4.3V-4.5C-4.3 -8.5 -2.6 -9.5 -2.6 -13V-20C-3.2 -23.5 -6.5 -25.5 -6.5 -32.4ZM-4.3 -5V35.6A4.3 4.3 0 0 0 4.3 35.6V-5Z"/>
+  <g transform="translate(100 100) rotate(-45)">
+    <path fill="#F77B39" stroke="#111" stroke-width="3.4" paint-order="stroke" d="M-4.3 -8.6V-36C-4.3 -41.8 -2.2 -45.6 1.1 -47.8C5.1 -43.4 6.6 -36.4 6.6 -27.4V-8.6ZM-4.3 -7.2V35.6A4.3 4.3 0 0 0 4.3 35.6V-7.2Z"/>
+    <path fill="#111" d="M-1.5 14a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0M-1.5 27a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"/>
+  </g>
+  <!-- ribbon: MANAUS -->
+  <path fill="#F77B39" d="M10.82 147.32A132 132 0 0 0 189.18 147.32L173.46 142.35L170.26 126.68A104 104 0 0 1 29.74 126.68L26.54 142.35Z"/>
+  <g fill="#111" color="#111">
+    <use href="#ca-M" transform="rotate(14.71 100 50) translate(100 174.5)"/>
+    <use href="#ca-A" transform="rotate(8.04 100 50) translate(100 174.5)"/>
+    <use href="#ca-N" transform="rotate(1.87 100 50) translate(100 174.5)"/>
+    <use href="#ca-A" transform="rotate(-4.3 100 50) translate(100 174.5)"/>
+    <use href="#ca-U" transform="rotate(-10.12 100 50) translate(100 174.5)"/>
+    <use href="#ca-S" transform="rotate(-15.51 100 50) translate(100 174.5)"/>
+    <path d="M148.53 153.6L150.34 155.38L152.69 154.4L151.55 156.67L153.21 158.6L150.69 158.21L149.38 160.39L148.96 157.88L146.49 157.3L148.75 156.13ZM51.47 153.6L51.25 156.13L53.51 157.3L51.04 157.88L50.62 160.39L49.31 158.21L46.79 158.6L48.45 156.67L47.31 154.4L49.66 155.38Z"/>
+  </g>
+</svg>

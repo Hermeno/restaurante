@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Calçada Alta | Cozinha Portuguesa no Centro de Manaus</title>
+  <meta name="description" content="Restaurante português no Centro de Manaus desde 1989: Bacalhau à Lagareira, bolinho de bacalhau, peixes da Amazônia e cerveja gelada. Pedidos e reservas: (92) 99417-3269.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Restaurante Calçada Alta | Cozinha Portuguesa em Manaus">
+  <meta property="og:description" content="Desde 1989, o melhor da culinária luso-brasileira em Manaus. Rua Costa Azevedo, 96 - Centro.">
+  <meta property="og:url" content="https://restaurante-calcada-alta.onrender.com/">
+  <meta property="og:image" content="https://restaurante-calcada-alta.onrender.com/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Homenaje&family=Kumbh+Sans:wght@700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Restaurante Calçada Alta - início"><img src="img/logo.svg" alt="" width="66" height="66"><span>Calçada <b>Alta</b></span></a>
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="#inicio" class="active">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#populares">Populares</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#pedido">Pedido</a>
+      </nav>
+      <a href="https://wa.me/5592994173269?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Cal%C3%A7ada%20Alta." class="btn header__btn" target="_blank" rel="noopener">Contato</a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-burger"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__tag">O melhor da culinária luso-brasileira...</p>
+          <h1>Sabores de <span>Portugal</span> no Coração de Manaus</h1>
+          <p>Bacalhau à Lagareira, bolinho de bacalhau, peixes da Amazônia e a cerveja estupidamente gelada que Manaus conhece desde 1989. Venha ao nosso salão no Centro ou faça seu pedido pelo WhatsApp.</p>
+          <div class="hero__btns">
+            <a href="#pedido" class="btn">Peça Agora</a>
+            <a href="#sobre" class="btn btn--light">Saiba Mais</a>
+          </div>
+        </div>
+        <div class="hero__img"><img src="img/hero-prato.webp" alt="Peixe inteiro grelhado na tábua com limão e pimenta-rosa" fetchpriority="high" width="528" height="704"></div>
+      </div>
+    </section>
+
+    <section class="about container" id="sobre">
+      <div class="about__img"><img src="img/sobre-donos.jpg" alt="Marco Silva e Jucy Teixeira, proprietários do Calçada Alta, com trajes tradicionais portugueses" loading="lazy" width="1000" height="667"></div>
+      <div class="about__text">
+        <h2 class="about__title">Sobre nós</h2>
+        <p>Desde 1989, o Calçada Alta reúne Manaus em volta da boa mesa portuguesa, a poucos passos do Teatro Amazonas. A casa foi fundada pelo português Antônio Silva, da Póvoa de Varzim, e pela manauara Clementina Silva, e ganhou o nome do piso elevado do imóvel.</p>
+        <p>Hoje, com Marco Silva e Jucy Teixeira à frente, seguimos servindo bacalhau, peixes da região, filés e petiscos premiados no Comida di Buteco. Abrimos de terça a sábado, das 8h às 22h, e domingo e segunda, das 8h às 16h.</p>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante%20Cal%C3%A7ada%20Alta%2C%20R.%20Costa%20Azevedo%2C%2096%20-%20Centro%2C%20Manaus%20-%20AM" class="btn" target="_blank" rel="noopener">Como Chegar</a>
+      </div>
+    </section>
+
+    <section class="menu container" id="cardapio">
+      <h2 class="title">Nosso Cardápio <span>Especial</span></h2>
+      <div class="menu__tabs" role="tablist" aria-label="Categorias do cardápio">
+        <button class="tab active" role="tab" id="tab-1" aria-selected="true" aria-controls="aba-1">Petiscos</button>
+        <button class="tab" role="tab" id="tab-2" aria-selected="false" aria-controls="aba-2">Executivos</button>
+        <button class="tab" role="tab" id="tab-3" aria-selected="false" aria-controls="aba-3">Bacalhau</button>
+        <button class="tab" role="tab" id="tab-4" aria-selected="false" aria-controls="aba-4">Sobremesas</button>
+      </div>
+      <div class="menu__panel" id="aba-1" role="tabpanel" aria-labelledby="tab-1">
+        <div class="menu__img"><img src="img/cardapio-petiscos.jpg" alt="Ligeirinha: torradinhas com cebola roxa e azeitona preta" loading="lazy" width="960" height="640"></div>
+        <ol class="menu__list">
+          <li><h3><span>01.</span>Patanisca</h3><p>Bacalhau empanado, receita premiada no Comida di Buteco. <b>R$ 62,00</b></p></li>
+          <li><h3><span>02.</span>Ligeirinha</h3><p>Torradinhas com cebola roxa e azeitona preta, porção com 8 unidades. <b>R$ 78,00</b></p></li>
+          <li><h3><span>03.</span>Pastel de Bacalhau</h3><p>Porção com cinco pastéis de bacalhau. <b>R$ 45,00</b></p></li>
+          <li><h3><span>04.</span>Isca de Filé com Farofa de Ovo</h3><p>Iscas de filé com farofa de ovo e batata. <b>R$ 68,00</b></p></li>
+        </ol>
+      </div>
+      <div class="menu__panel" id="aba-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+        <div class="menu__img"><img src="img/cardapio-executivos.jpg" alt="Prato executivo de peixe grelhado com arroz, farofa e vinagrete" loading="lazy" width="960" height="640"></div>
+        <ol class="menu__list">
+          <li><h3><span>01.</span>Pirarucu Amazônico</h3><p>Pirarucu grelhado no tucupi, jambu refogado, arroz e farofa. <b>R$ 49,00</b></p></li>
+          <li><h3><span>02.</span>Tucunaré</h3><p>Com arroz, feijão, vinagrete e farofa. <b>R$ 55,00</b></p></li>
+          <li><h3><span>03.</span>Tambaqui</h3><p>Com arroz, feijão, vinagrete e farofa. <b>R$ 43,00</b></p></li>
+          <li><h3><span>04.</span>Bife à Cavalo</h3><p>Bife com ovo frito, arroz, feijão, macarrão, farofa e salada. <b>R$ 39,00</b></p></li>
+        </ol>
+      </div>
+      <div class="menu__panel" id="aba-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+        <div class="menu__img"><img src="img/cardapio-bacalhau.jpg" alt="Bacalhau Zé do Pipo gratinado na travessa" loading="lazy" width="960" height="640"></div>
+        <ol class="menu__list">
+          <li><h3><span>01.</span>Bacalhau Zé do Pipo</h3><p>Lascas gratinadas com purê de batata, maionese e queijo, com arroz. Para 2 pessoas. <b>R$ 345,00</b></p></li>
+          <li><h3><span>02.</span>Bacalhau Antônio da Calçada</h3><p>Lascas gratinadas com molho branco, claras em neve e queijo, com arroz. Para 2 pessoas. <b>R$ 325,00</b></p></li>
+          <li><h3><span>03.</span>Bacalhau à Espanhola</h3><p>Lascas, batatas, cebola e tomate cozidos no azeite, com arroz. Para 2 pessoas. <b>R$ 325,00</b></p></li>
+          <li><h3><span>04.</span>Bacalhau à Brás</h3><p>Bacalhau desfiado com ovos, batata palha, cebola e azeitona, com arroz. Para 1 pessoa. <b>R$ 125,00</b></p></li>
+        </ol>
+      </div>
+      <div class="menu__panel" id="aba-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+        <div class="menu__img"><img src="img/cardapio-sobremesas.jpg" alt="Queijadinhas de coco sobre tábua de madeira" loading="lazy" width="960" height="640"></div>
+        <ol class="menu__list">
+          <li><h3><span>01.</span>Queijadinha de Coco</h3><p>Docinho assado de coco e queijo. <b>R$ 17,00</b></p></li>
+          <li><h3><span>02.</span>Pastel de Belém</h3><p>A clássica tortinha portuguesa de massa folhada com creme. <b>R$ 17,00</b></p></li>
+          <li><h3><span>03.</span>Pudim de Leite</h3><p>Pudim de leite com calda de caramelo. <b>R$ 17,00</b></p></li>
+          <li><h3><span>04.</span>Brownie com Sorvete</h3><p>Brownie de chocolate servido com sorvete. <b>R$ 34,00</b></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="popular" id="populares">
+      <img class="deco deco--left" src="img/deco-esquerda.webp" alt="" loading="lazy" width="322" height="420">
+      <img class="deco deco--right" src="img/deco-direita.webp" alt="" loading="lazy" width="322" height="420">
+      <img class="deco deco--right2" src="img/deco-direita.webp" alt="" loading="lazy" width="322" height="420">
+      <div class="container">
+        <h2 class="title">Os Mais <span>Pedidos</span> da Casa</h2>
+        <div class="popular__grid">
+          <article class="card">
+            <img src="img/popular-lagareira.jpg" alt="Bacalhau à Lagareira com pimentões, brócolis e batatas" loading="lazy" width="800" height="400">
+            <h3>Bacalhau à Lagareira</h3>
+            <div class="stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="price">R$ 163,00 <small>1 pessoa</small></p>
+            <button class="btn" type="button" data-item="Bacalhau à Lagareira (1 pessoa)">Adicionar ao Pedido</button>
+          </article>
+          <article class="card">
+            <img src="img/popular-bolinho.jpg" alt="Porção de bolinhos de bacalhau dourados" loading="lazy" width="800" height="400">
+            <h3>Bolinho de Bacalhau</h3>
+            <div class="stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="price">R$ 45,00 <small>5 unidades</small></p>
+            <button class="btn" type="button" data-item="Porção de Bolinho de Bacalhau (5 un.)">Adicionar ao Pedido</button>
+          </article>
+          <article class="card">
+            <img src="img/popular-tucunare.jpg" alt="Peixe frito coberto com cebola e pimentões ao escabeche" loading="lazy" width="800" height="400">
+            <h3>Tucunaré à Escabeche</h3>
+            <div class="stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="price">R$ 64,00</p>
+            <button class="btn" type="button" data-item="Tucunaré à Escabeche">Adicionar ao Pedido</button>
+          </article>
+          <article class="card">
+            <img src="img/popular-file.jpg" alt="Filé mignon acebolado ao molho com batata frita e farofa" loading="lazy" width="800" height="400">
+            <h3>Filé à Moda da Casa</h3>
+            <div class="stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="price">R$ 169,00 <small>2 pessoas</small></p>
+            <button class="btn" type="button" data-item="Filé à Moda da Casa (2 pessoas)">Adicionar ao Pedido</button>
+          </article>
+          <article class="card">
+            <img src="img/popular-pernil.jpg" alt="Sanduíche de pernil no pão crocante" loading="lazy" width="800" height="400">
+            <h3>Sanduíche de Pernil</h3>
+            <div class="stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="price">R$ 32,00</p>
+            <button class="btn" type="button" data-item="Sanduíche de Pernil">Adicionar ao Pedido</button>
+          </article>
+          <article class="card">
+            <img src="img/popular-bolo.jpg" alt="Fatia do Bolo Tentador com calda" loading="lazy" width="800" height="400">
+            <h3>Bolo Tentador</h3>
+            <div class="stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="price">R$ 25,00 <small>fatia</small></p>
+            <button class="btn" type="button" data-item="Bolo Tentador (fatia)">Adicionar ao Pedido</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery container" id="galeria">
+      <h2 class="title">Nossa Galeria de <span>Sabores</span></h2>
+      <div class="gallery__grid">
+        <img src="img/galeria-valencia.jpg" alt="Arroz Valência com camarão, polvo e mexilhão na paelheira" loading="lazy" width="960" height="640">
+        <img src="img/galeria-bacalhoada.jpg" alt="Bacalhau com ovos cozidos, pimentões e azeitonas" loading="lazy" width="900" height="600">
+        <img src="img/galeria-carneiro.jpg" alt="Carneiro assado com batatas, servido aos sábados" loading="lazy" width="960" height="640">
+        <img src="img/galeria-cerveja.jpg" alt="Brinde com canecas de cerveja estupidamente gelada" loading="lazy" width="900" height="600">
+        <img src="img/galeria-peixe-frito.jpg" alt="Peixe frito inteiro com limão e batata frita" loading="lazy" width="900" height="600">
+        <img src="img/galeria-pudim.jpg" alt="Pudim de leite com calda de caramelo" loading="lazy" width="900" height="600">
+      </div>
+    </section>
+
+    <section class="order container" id="pedido">
+      <h2 class="title">Faça seu <span>Pedido</span></h2>
+      <div class="order__box">
+        <form class="order__form" id="form-pedido">
+          <input name="nome" placeholder="Seu nome" aria-label="Seu nome" autocomplete="name" required>
+          <input name="telefone" type="tel" placeholder="Seu WhatsApp" aria-label="Seu WhatsApp" autocomplete="tel" required>
+          <input name="endereco" placeholder="Endereço de entrega (deixe vazio para retirar no local)" aria-label="Endereço de entrega" autocomplete="street-address">
+          <input name="pagamento" placeholder="Forma de pagamento (Pix, cartão ou dinheiro)" aria-label="Forma de pagamento">
+          <textarea name="pedido" placeholder="Seu pedido (ex.: 1x Bacalhau à Lagareira)" aria-label="Seu pedido" required></textarea>
+          <button class="btn" type="submit">Enviar Pedido</button>
+        </form>
+        <div class="order__img"><img src="img/pedido-vinho.jpg" alt="Vinho português Caiado, taça e bacalhau servidos na mesa do Calçada Alta" loading="lazy" width="900" height="855"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <ul class="footer__info">
+        <li><i class="fa-solid fa-location-dot"></i><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Cal%C3%A7ada%20Alta%2C%20R.%20Costa%20Azevedo%2C%2096%20-%20Centro%2C%20Manaus%20-%20AM" target="_blank" rel="noopener">R. Costa Azevedo, 96 - Centro</a></li>
+        <li><i class="fa-brands fa-instagram"></i><a href="https://www.instagram.com/calcadaalta_restaurante/" target="_blank" rel="noopener">@calcadaalta_restaurante</a></li>
+        <li><i class="fa-solid fa-phone"></i><a href="https://wa.me/5592994173269" target="_blank" rel="noopener">Centro: (92) 99417-3269</a></li>
+        <li><i class="fa-solid fa-phone"></i><a href="https://wa.me/5592984299836" target="_blank" rel="noopener">Park Mall: (92) 98429-9836</a></li>
+      </ul>
+      <p class="footer__copy">Restaurante Calçada Alta © <span id="ano">2026</span>, Feito com <i class="fa-solid fa-heart"></i> em Manaus.</p>
+    </div>
+    <a href="#inicio" class="to-top" aria-label="Voltar ao topo"><i class="fa-solid fa-chevron-up"></i></a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

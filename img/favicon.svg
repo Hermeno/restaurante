@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Calçada Alta</title>
+  <!-- dark disc + orange ring -->
+  <circle cx="32" cy="32" r="31.5" fill="#111"/>
+  <circle cx="32" cy="32" r="27.8" fill="none" stroke="#F77B39" stroke-width="4.6"/>
+  <!-- fork, tines to the upper right -->
+  <path transform="translate(32 32) rotate(45) scale(1.08)" fill="#F77B39"
+        d="M-4.9 -15V-20.6A1.2 1.2 0 0 1 -2.5 -20.6V-15Z
+           M-1.2 -15V-20.6A1.2 1.2 0 0 1 1.2 -20.6V-15Z
+           M2.5 -15V-20.6A1.2 1.2 0 0 1 4.9 -20.6V-15Z
+           M-4.9 -15.4H4.9V-14C4.9 -11 2.4 -10 1.7 -8V-5.5C1.7 -3.6 2.5 -3.2 2.5 -1V0H-2.5V-1C-2.5 -3.2 -1.7 -3.6 -1.7 -5.5V-8C-2.4 -10 -4.9 -11 -4.9 -14Z
+           M-2.5 -1.5V16.5A2.5 2.5 0 0 0 2.5 16.5V-1.5Z"/>
+  <!-- knife, blade to the upper left; the dark outline cuts it free of the fork -->
+  <path transform="translate(32 32) rotate(-45) scale(1.08)" fill="#F77B39" stroke="#111" stroke-width="2.8" paint-order="stroke"
+        d="M-2.5 -4V-16.6C-2.5 -19.2 -1.4 -21 0.6 -22C3 -19.8 3.9 -16.6 3.9 -12.2V-4Z
+           M-2.5 -3.1V16.5A2.5 2.5 0 0 0 2.5 16.5V-3.1Z"/>
+</svg>
